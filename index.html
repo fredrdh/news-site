@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notícias - GNews (Exemplo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Notícias</h1>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Pesquisar notícias..." aria-label="Pesquisar notícias">
+        <button id="searchBtn" aria-label="Buscar">Buscar</button>
+      </div>
+    </div>
+    <nav class="categories" aria-label="Categorias">
+      <div class="container" id="categories"></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="headlines" class="grid"></section>
+    <div id="loading" class="loading">Carregando...</div>
+    <div id="error" class="error" role="alert"></div>
+  </main>
+
+  <footer class="site-footer container">
+    <p>Projeto de exemplo usando a API GNews — idioma: português (pt-BR)</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
